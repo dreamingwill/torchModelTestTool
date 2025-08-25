@@ -14,4 +14,10 @@
 .cxx
 local.properties
 .pt
-.apk
+# Compiled release files
+/app/release/
+*.apk
+*.aab
+
+# Local configuration files
+.idea/
